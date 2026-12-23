@@ -1,0 +1,35 @@
+# Gradle
+.gradle/
+.kotlin/
+build/
+gradle/wrapper/gradle-wrapper.jar
+
+# IDEs
+.idea/
+*.iml
+out/
+.vscode/
+
+# OS
+.DS_Store
+
+# Local tool settings (Claude Code, direnv, etc.)
+.claude/
+.envrc
+
+# Any JVM binary artifacts — this repo is source-only
+*.jar
+*.war
+*.class
+
+# Credentials / secrets — Temporal Cloud mTLS certs, API keys, envconfig TOML
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+temporal.toml
+temporal.local.toml
+client-config.toml
